@@ -127,3 +127,12 @@ footer .legal{display:flex;flex-wrap:wrap;gap:20px}
   .about .lead{font-size:24px}
   .links{gap:18px}
 }
+
+/* Fase 3: selector de idioma, bloque de huecos y siguiente paso */
+.links a.lang{color:var(--muted);border-left:1px solid var(--line);padding-left:24px}
+.links a.lang:hover{color:var(--teal)}
+.hero h1{max-width:920px;text-wrap:balance}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px 40px}
+.grid3 .item h3{font-size:22px}
+.contact .next{margin:0;font-size:17px;color:var(--body);max-width:620px}
+@media (max-width:640px){.links a.lang{padding-left:18px}}
